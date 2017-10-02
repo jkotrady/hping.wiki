@@ -7,7 +7,7 @@ V spojení s hping-om bol aj vynájdený tzv. Idle Scan portov - viď. nižšie.
 
 ## Inštalácia
 
-[Debian vdi](http://www.osboxes.org/debian/)
+[Debian vdi](https://drive.google.com/open?id=0B5GbCCTY4-lwTUNFdHJSRnFaeDg)
 
 `apt install hping3`
 
