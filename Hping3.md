@@ -83,7 +83,7 @@ Bind ctrl+z
 
 
 
-`hping -I enp0s3 -z -t 6 -S mail.test.com -p 143 `
+`hping3 -I enp0s3 -z -t 6 -S mail.test.com -p 143 `
 
 
 Listen mod - počúva všetko so signatúrou HTTP - obsahuje to packet
