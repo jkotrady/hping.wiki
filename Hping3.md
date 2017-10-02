@@ -211,11 +211,35 @@ V TCL je všetko string! Dôležité premenné:
     after 10 send_probe
     after idle recv_probe
 
+### dictionary
+
+    [dict set dictname key value]
+    [dict size dictname]
+    [dict get $dictname $keyname]
+    [dict exists $dictname $key]
+
+
+### file
+
+    set a [open myfile]
+    set lines [split [read $a] "\n"]
+    close $a;
+    foreach line $lines {
+        # do something with each line...
+    }
+
+
+
 Úloha: Naprogramujte faktorial - rekurzívne a nerekurzívne!
 
 Úloha: Vypíšte všetko, čo dostanete na vstup!
 
+Úloha: Vypíšte počet výskytov každého slova (1 riadok = 1 slovo) v súbore ktorý dostane skript na vstup!
+
+
 ## TCL a hping3
+[API](http://wiki.hping.org/34)
+
 
     hping send "ip(saddr=,daddr=,ttl=255)+tcp(sport=666,dport=80,flags=s)"
 
